@@ -1,18 +1,27 @@
 <div align="center">
 
-# ♜ RookHub
+<img src="assets/rookhub_logo.jpg" alt="RookHub" width="220" />
 
-**Ecossistema de xadrez físico conectado por visão computacional, software embarcado e hardware aberto.**
+# RookHub
 
-*Do tabuleiro físico ao PGN, análise local e partidas online — sem depender de tabuleiros eletrônicos caros.*
+**Visão computacional para o xadrez físico.**
+
+*Transformando tabuleiros comuns em tabuleiros inteligentes sem sensores eletrônicos por meio de um ecossistema modular.*
+
+<p>
+  <img src="https://img.shields.io/badge/Vis%C3%A3o_Computacional-OpenCV-167943?style=for-the-badge&labelColor=181B20" alt="Visão Computacional" />
+  <img src="https://img.shields.io/badge/Mobile-Android_%2F_Kotlin-F5CE3E?style=for-the-badge&labelColor=181B20&logoColor=181B20" alt="Android / Kotlin" />
+  <img src="https://img.shields.io/badge/Core-Python-167943?style=for-the-badge&labelColor=181B20" alt="Python" />
+  <img src="https://img.shields.io/badge/Hardware-CAD_%2F_3D_Print-F5CE3E?style=for-the-badge&labelColor=181B20" alt="Hardware 3D" />
+</p>
 
 </div>
 
 ---
 
-## O que é o RookHub?
+## Sobre a RookHub
 
-O **RookHub** reúne os projetos de software, motor de regras e hardware desenvolvidos para digitalizar, registrar e conectar partidas jogadas em **tabuleiros de xadrez físicos** usando apenas a câmera de um celular.
+A **RookHub** é uma organização de tecnologia focada em visão computacional aplicada ao xadrez físico. Nosso objetivo é levar registro automático em PGN, análise local e partidas online para qualquer tabuleiro físico de torneio — usando apenas a câmera de um celular, software modular e hardware acessível.
 
 ---
 
@@ -43,5 +52,5 @@ O **RookHub** reúne os projetos de software, motor de regras e hardware desenvo
 ---
 
 <div align="center">
-  <sub>Desenvolvido no ecossistema <strong>RookHub</strong>.</sub>
+  <sub><strong>RookHub</strong> · Visão computacional para o xadrez físico.</sub>
 </div>
